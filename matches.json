@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T02:00:27+08:00",
+  "updatedAt": "2026-12-05T07:06:15+08:00",
   "matches": [
     {
       "league": "",
       "leagueType": "NBA",
       "matchStage": "季后赛",
       "leagueRound": null,
-      "homeTeam": "迈阿密热火",
-      "awayTeam": "华盛顿奇才",
-      "time": "08:30",
-      "date": "2026-12-04",
+      "homeTeam": "亚特兰大老鹰",
+      "awayTeam": "费城76人",
+      "time": "08:00",
+      "date": "2026-12-05",
       "category": "篮球",
       "isImportant": true,
       "status": "upcoming"
@@ -20,37 +20,11 @@
       "leagueType": "NBA",
       "matchStage": "季后赛",
       "leagueRound": null,
-      "homeTeam": "芝加哥公牛",
-      "awayTeam": "克利夫兰骑士",
-      "time": "09:00",
-      "date": "2026-12-04",
+      "homeTeam": "达拉斯独行侠",
+      "awayTeam": "圣安东尼奥马刺",
+      "time": "10:30",
+      "date": "2026-12-05",
       "category": "篮球",
-      "isImportant": true,
-      "status": "upcoming"
-    },
-    {
-      "league": "",
-      "leagueType": "NBA",
-      "matchStage": "季后赛",
-      "leagueRound": null,
-      "homeTeam": "波特兰开拓者",
-      "awayTeam": "犹他爵士",
-      "time": "11:00",
-      "date": "2026-12-04",
-      "category": "篮球",
-      "isImportant": true,
-      "status": "upcoming"
-    },
-    {
-      "league": "",
-      "leagueType": "英超",
-      "matchStage": "常规赛",
-      "leagueRound": null,
-      "homeTeam": "托特纳姆热刺",
-      "awayTeam": "富勒姆",
-      "time": "04:00",
-      "date": "2026-12-04",
-      "category": "足球",
       "isImportant": true,
       "status": "upcoming"
     },
@@ -65,7 +39,7 @@
       "date": "2026-12-05",
       "category": "足球",
       "isImportant": false,
-      "status": "upcoming"
+      "status": "finished"
     },
     {
       "league": "",
@@ -78,7 +52,7 @@
       "date": "2026-12-05",
       "category": "足球",
       "isImportant": false,
-      "status": "upcoming"
+      "status": "finished"
     },
     {
       "league": "",
@@ -91,6 +65,97 @@
       "date": "2026-12-05",
       "category": "足球",
       "isImportant": false,
+      "status": "finished"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "切尔西",
+      "awayTeam": "利物浦",
+      "time": "20:30",
+      "date": "2026-12-05",
+      "category": "足球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Hull City",
+      "time": "23:00",
+      "date": "2026-12-05",
+      "category": "足球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "阿斯顿维拉",
+      "awayTeam": "水晶宫",
+      "time": "23:00",
+      "date": "2026-12-05",
+      "category": "足球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "Leeds United",
+      "awayTeam": "伊普斯维奇",
+      "time": "23:00",
+      "date": "2026-12-05",
+      "category": "足球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "曼联",
+      "awayTeam": "Coventry City",
+      "time": "23:00",
+      "date": "2026-12-05",
+      "category": "足球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "诺丁汉森林",
+      "awayTeam": "布莱顿",
+      "time": "01:30",
+      "date": "2026-12-06",
+      "category": "足球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "英超",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "布伦特福德",
+      "awayTeam": "曼城",
+      "time": "04:00",
+      "date": "2026-12-06",
+      "category": "足球",
+      "isImportant": true,
       "status": "upcoming"
     },
     {
@@ -211,597 +276,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Zhao Xintong",
-      "awayTeam": "Zhang Anda",
-      "time": "03:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Mark Allen",
-      "awayTeam": "John Higgins",
-      "time": "03:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Sion Stuart",
-      "awayTeam": "Patrick Whelan",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Harvey Chandler",
-      "awayTeam": "William Hurley",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Lou Ming",
-      "awayTeam": "Robert Milkins",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Krzysztof Czapnik",
-      "awayTeam": "Luke Simmonds",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Jason Wright",
-      "awayTeam": "Sybren Sokolowski",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Billy Castle",
-      "awayTeam": "Hayden Staniland",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Selby Wu",
-      "awayTeam": "Daniel Boyes",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "James Silverwood",
-      "awayTeam": "Mark Bell",
-      "time": "18:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Saqib Nasir",
-      "awayTeam": "Mark Lloyd",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Edward Jones",
-      "awayTeam": "Simon Bedford",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Reuben Gingell",
-      "awayTeam": "Evan Munro",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Velian Dimitrov",
-      "awayTeam": "Jack Bradford",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Jake Robinson",
-      "awayTeam": "Luke Pinches",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Shane Hellyer",
-      "awayTeam": "Jack Borwick",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Ethan Llewellyn",
-      "awayTeam": "Mario Katrani",
-      "time": "20:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "QF",
-      "leagueRound": null,
-      "homeTeam": "Chang Bingyu",
-      "awayTeam": "Mark J Williams",
-      "time": "21:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "QF",
-      "leagueRound": null,
-      "homeTeam": "Judd Trump",
-      "awayTeam": "Ronnie O'Sullivan",
-      "time": "21:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Andy Lee",
-      "awayTeam": "Paul Deaville",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Vladislav Gradinari",
-      "awayTeam": "Nattanapong Chaikul",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Nigel Clarke",
-      "awayTeam": "Ryan Thomerson",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Ryan Causton",
-      "awayTeam": "Kian Dennett",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Daniel Williams",
-      "awayTeam": "Robbie McGuigan",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Yaron Bodor",
-      "awayTeam": "Richard Binns",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Kayden Brierley",
-      "awayTeam": "Peter Devlin",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 1",
-      "leagueRound": null,
-      "homeTeam": "Shaun Liu",
-      "awayTeam": "Faizaan Mohammed",
-      "time": "22:00",
-      "date": "2026-12-04",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Riley Powell",
-      "awayTeam": "Arsenii Korolev",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Jack Harris",
-      "awayTeam": "Joseph Casha",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Farakh Ajaib",
-      "awayTeam": "Jeff Cundy",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "John Welsh",
-      "awayTeam": "Umut Dikme",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Peter Lines",
-      "awayTeam": "Tomasz Skalski",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Duane Jones",
-      "awayTeam": "Allan Taylor",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Simon Blackwell",
-      "awayTeam": "Zachary Richardson",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Kuldesh Johal",
-      "awayTeam": "Daniel Womersley",
-      "time": "00:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Callum Beresford",
-      "awayTeam": "Matthew Glasby",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Amir Nardeia",
-      "awayTeam": "Barry Pinches",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "William Lemons",
-      "awayTeam": "Phuntsok Jaegers",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Joel Connolly",
-      "awayTeam": "Brian Ochoiski",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Ryan Davies",
-      "awayTeam": "Gerard Greene",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Mark Davis",
-      "awayTeam": "Sean Maddocks",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Alex Millington",
-      "awayTeam": "Crofts",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Rd 2",
-      "leagueRound": null,
-      "homeTeam": "Chris Peplow",
-      "awayTeam": "Sanderson Lam",
-      "time": "02:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "QF",
-      "leagueRound": null,
-      "homeTeam": "Zhao Xintong",
-      "awayTeam": "M Allen",
-      "time": "03:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "QF",
-      "leagueRound": null,
-      "homeTeam": "Shaun Murphy",
-      "awayTeam": "Wu Yize",
-      "time": "03:00",
-      "date": "2026-12-05",
-      "category": "其他",
-      "isImportant": false,
-      "status": "upcoming"
-    },
-    {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
       "homeTeam": "Mark Joyce",
-      "awayTeam": "Brindle",
+      "awayTeam": "Haydon Pinhey",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -809,12 +289,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Tahir",
-      "awayTeam": "D Smith",
+      "homeTeam": "Haris Tahir",
+      "awayTeam": "George Pragnell",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -822,7 +302,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -835,12 +315,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
       "homeTeam": "Nathan Jones",
-      "awayTeam": "Stuart",
+      "awayTeam": "Patrick Whelan",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -848,12 +328,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Chandler",
-      "awayTeam": "Lou",
+      "homeTeam": "Harvey Chandler",
+      "awayTeam": "Lou Ming",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -861,12 +341,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Czapnik",
-      "awayTeam": "J Wright",
+      "homeTeam": "Luke Simmonds",
+      "awayTeam": "Jason Wright",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -874,12 +354,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "B J Castle",
-      "awayTeam": "Wu",
+      "homeTeam": "Billy Castle",
+      "awayTeam": "Daniel Boyes",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -887,12 +367,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Silverwood",
-      "awayTeam": "Saqib Nasir",
+      "homeTeam": "Mark Bell",
+      "awayTeam": "Mark Lloyd",
       "time": "18:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -900,12 +380,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "E Jones",
-      "awayTeam": "Gingell",
+      "homeTeam": "Simon Bedford",
+      "awayTeam": "Evan Munro",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -913,12 +393,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Dimitrov",
-      "awayTeam": "Robinson",
+      "homeTeam": "Jack Bradford",
+      "awayTeam": "Luke Pinches",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -926,12 +406,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
       "homeTeam": "Shachar Ruberg",
-      "awayTeam": "Hellyer",
+      "awayTeam": "Jack Borwick",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -939,12 +419,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Llewellyn",
-      "awayTeam": "Andy Lee",
+      "homeTeam": "Ethan Llewellyn",
+      "awayTeam": "Paul Deaville",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -952,12 +432,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Gradinari",
-      "awayTeam": "N Clarke",
+      "homeTeam": "Nattanapong Chaikul",
+      "awayTeam": "Ryan Thomerson",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -965,12 +445,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Causton",
-      "awayTeam": "D Williams",
+      "homeTeam": "Ryan Causton",
+      "awayTeam": "Robbie McGuigan",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -978,12 +458,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Bodor",
-      "awayTeam": "Brierley",
+      "homeTeam": "Yaron Bodor",
+      "awayTeam": "Kayden Brierley",
       "time": "20:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -991,11 +471,11 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
-      "homeTeam": "Shaun Liu",
+      "homeTeam": "Faizaan Mohammed",
       "awayTeam": "Sebastian Milewski",
       "time": "20:00",
       "date": "2026-12-05",
@@ -1004,12 +484,25 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "SF",
+      "leagueRound": null,
+      "homeTeam": "Chang Bingyu",
+      "awayTeam": "Judd Trump",
+      "time": "21:00",
+      "date": "2026-12-05",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "Powell",
-      "awayTeam": "J Harris",
+      "homeTeam": "Riley Powell",
+      "awayTeam": "Jack Harris",
       "time": "22:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -1017,12 +510,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "Ajaib",
-      "awayTeam": "John Welsh",
+      "homeTeam": "Farakh Ajaib",
+      "awayTeam": "Umut Dikme",
       "time": "22:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -1030,12 +523,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "P Lines",
-      "awayTeam": "D Jones",
+      "homeTeam": "Peter Lines",
+      "awayTeam": "Allan Taylor",
       "time": "22:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -1043,12 +536,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "Blackwell",
-      "awayTeam": "Johal",
+      "homeTeam": "Simon Blackwell",
+      "awayTeam": "Daniel Womersley",
       "time": "22:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -1056,12 +549,12 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "Beresford",
-      "awayTeam": "Nardeia",
+      "homeTeam": "Callum Beresford",
+      "awayTeam": "Barry Pinches",
       "time": "22:00",
       "date": "2026-12-05",
       "category": "其他",
@@ -1069,11 +562,11 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "Lemons",
+      "homeTeam": "Phuntsok Jaegers",
       "awayTeam": "Joel Connolly",
       "time": "22:00",
       "date": "2026-12-05",
@@ -1082,11 +575,11 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 3",
       "leagueRound": null,
-      "homeTeam": "R Davies",
+      "homeTeam": "Ryan Davies",
       "awayTeam": "Mark Davis",
       "time": "22:00",
       "date": "2026-12-05",
@@ -1095,7 +588,202 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Bulcsu Revesz",
+      "awayTeam": "Sanderson Lam",
+      "time": "22:00",
+      "date": "2026-12-05",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "M Joyce",
+      "awayTeam": "Tahir",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Hamim Hussain",
+      "awayTeam": "Nathan Jones",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Chandler",
+      "awayTeam": "Simmonds",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "B J Castle",
+      "awayTeam": "M Bell",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Bedford",
+      "awayTeam": "Bradford",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Ruberg",
+      "awayTeam": "Llewellyn",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Chaikul",
+      "awayTeam": "Causton",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 3",
+      "leagueRound": null,
+      "homeTeam": "Bodor",
+      "awayTeam": "F Mohammed",
+      "time": "00:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 4",
+      "leagueRound": null,
+      "homeTeam": "Powell",
+      "awayTeam": "Ajaib",
+      "time": "02:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 4",
+      "leagueRound": null,
+      "homeTeam": "P Lines",
+      "awayTeam": "Blackwell",
+      "time": "02:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 4",
+      "leagueRound": null,
+      "homeTeam": "Beresford",
+      "awayTeam": "Jaegers",
+      "time": "02:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Rd 4",
+      "leagueRound": null,
+      "homeTeam": "R Davies",
+      "awayTeam": "Revesz",
+      "time": "02:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "SF",
+      "leagueRound": null,
+      "homeTeam": "Zhang Anda",
+      "awayTeam": "Wu Yize",
+      "time": "03:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": false,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
+      "leagueType": "斯诺克",
+      "matchStage": "Final",
+      "leagueRound": null,
+      "homeTeam": "Chang Bingyu",
+      "awayTeam": "Wu Yize",
+      "time": "21:00",
+      "date": "2026-12-06",
+      "category": "其他",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1108,7 +796,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1121,7 +809,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1134,7 +822,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1147,7 +835,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1160,7 +848,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1173,7 +861,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1186,7 +874,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1199,7 +887,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1212,7 +900,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1225,7 +913,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1238,7 +926,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1251,7 +939,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1264,7 +952,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1277,7 +965,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1290,7 +978,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1303,7 +991,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1316,7 +1004,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1329,7 +1017,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1342,7 +1030,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1355,7 +1043,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1368,7 +1056,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1381,7 +1069,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1394,7 +1082,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1407,7 +1095,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1420,7 +1108,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1433,7 +1121,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1446,7 +1134,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1459,7 +1147,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1472,7 +1160,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1485,7 +1173,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1498,7 +1186,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1511,7 +1199,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1524,7 +1212,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1537,7 +1225,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1550,7 +1238,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1563,7 +1251,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1576,7 +1264,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1589,7 +1277,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1602,7 +1290,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1615,7 +1303,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1628,7 +1316,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1641,7 +1329,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1654,7 +1342,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1667,7 +1355,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1680,7 +1368,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1693,7 +1381,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1706,7 +1394,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1719,7 +1407,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1732,7 +1420,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1745,7 +1433,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1758,7 +1446,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1771,7 +1459,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1784,7 +1472,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1797,7 +1485,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1810,7 +1498,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1823,7 +1511,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1836,7 +1524,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1849,7 +1537,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1862,7 +1550,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1875,7 +1563,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1888,7 +1576,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1901,7 +1589,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1914,7 +1602,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1927,7 +1615,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1940,7 +1628,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1953,7 +1641,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1966,7 +1654,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1979,7 +1667,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -1992,7 +1680,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2005,7 +1693,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2018,7 +1706,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2031,7 +1719,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2044,7 +1732,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2057,7 +1745,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2070,7 +1758,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2083,7 +1771,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2096,7 +1784,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2109,7 +1797,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2122,7 +1810,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2135,7 +1823,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2148,7 +1836,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2161,7 +1849,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2174,7 +1862,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2187,7 +1875,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2200,7 +1888,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2213,7 +1901,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2226,7 +1914,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2239,7 +1927,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2252,7 +1940,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2265,7 +1953,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2278,7 +1966,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2291,7 +1979,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2304,7 +1992,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2317,7 +2005,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2330,7 +2018,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2343,7 +2031,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -2356,7 +2044,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -2369,7 +2057,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -2382,7 +2070,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -2395,7 +2083,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2408,7 +2096,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2421,7 +2109,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2434,7 +2122,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2447,7 +2135,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2460,7 +2148,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2473,7 +2161,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2486,7 +2174,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2499,7 +2187,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2512,7 +2200,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2525,7 +2213,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2538,7 +2226,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2551,7 +2239,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2564,7 +2252,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2577,7 +2265,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2590,7 +2278,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -2603,7 +2291,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -2616,7 +2304,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -2629,7 +2317,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -2642,7 +2330,7 @@
       "status": "upcoming"
     },
     {
-      "league": "UK Championship (28 Nov - 6 Dec 2026)",
+      "league": "Q Tour 5 (3-6 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
