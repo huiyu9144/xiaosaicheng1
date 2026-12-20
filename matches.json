@@ -1,16 +1,68 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T03:41:43+08:00",
+  "updatedAt": "2026-12-21T03:59:16+08:00",
   "matches": [
     {
       "league": "",
       "leagueType": "NBA",
       "matchStage": "季后赛",
       "leagueRound": null,
-      "homeTeam": "夏洛特黄蜂",
-      "awayTeam": "波特兰开拓者",
+      "homeTeam": "布鲁克林篮网",
+      "awayTeam": "华盛顿奇才",
+      "time": "04:00",
+      "date": "2026-12-21",
+      "category": "篮球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "NBA",
+      "matchStage": "季后赛",
+      "leagueRound": null,
+      "homeTeam": "多伦多猛龙",
+      "awayTeam": "休斯顿火箭",
+      "time": "04:30",
+      "date": "2026-12-21",
+      "category": "篮球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "NBA",
+      "matchStage": "季后赛",
+      "leagueRound": null,
+      "homeTeam": "孟菲斯灰熊",
+      "awayTeam": "菲尼克斯太阳",
+      "time": "05:00",
+      "date": "2026-12-21",
+      "category": "篮球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "NBA",
+      "matchStage": "季后赛",
+      "leagueRound": null,
+      "homeTeam": "克利夫兰骑士",
+      "awayTeam": "犹他爵士",
       "time": "07:00",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
+      "category": "篮球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "NBA",
+      "matchStage": "季后赛",
+      "leagueRound": null,
+      "homeTeam": "迈阿密热火",
+      "awayTeam": "萨克拉门托国王",
+      "time": "07:00",
+      "date": "2026-12-21",
       "category": "篮球",
       "isImportant": true,
       "status": "upcoming"
@@ -21,9 +73,9 @@
       "matchStage": "季后赛",
       "leagueRound": null,
       "homeTeam": "亚特兰大老鹰",
-      "awayTeam": "奥兰多魔术",
+      "awayTeam": "俄克拉荷马雷霆",
       "time": "08:00",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "篮球",
       "isImportant": true,
       "status": "upcoming"
@@ -33,10 +85,23 @@
       "leagueType": "NBA",
       "matchStage": "季后赛",
       "leagueRound": null,
-      "homeTeam": "达拉斯独行侠",
-      "awayTeam": "芝加哥公牛",
+      "homeTeam": "新奥尔良鹈鹕",
+      "awayTeam": "圣安东尼奥马刺",
+      "time": "08:00",
+      "date": "2026-12-21",
+      "category": "篮球",
+      "isImportant": true,
+      "status": "upcoming"
+    },
+    {
+      "league": "",
+      "leagueType": "NBA",
+      "matchStage": "季后赛",
+      "leagueRound": null,
+      "homeTeam": "波士顿凯尔特人",
+      "awayTeam": "底特律活塞",
       "time": "09:00",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "篮球",
       "isImportant": true,
       "status": "upcoming"
@@ -46,38 +111,64 @@
       "leagueType": "NBA",
       "matchStage": "季后赛",
       "leagueRound": null,
-      "homeTeam": "丹佛掘金",
-      "awayTeam": "洛杉矶湖人",
-      "time": "10:00",
-      "date": "2026-12-20",
+      "homeTeam": "密尔沃基雄鹿",
+      "awayTeam": "金州勇士",
+      "time": "09:00",
+      "date": "2026-12-21",
       "category": "篮球",
       "isImportant": true,
       "status": "upcoming"
     },
     {
       "league": "",
-      "leagueType": "意甲",
-      "matchStage": "常规赛",
+      "leagueType": "NBA",
+      "matchStage": "季后赛",
       "leagueRound": null,
-      "homeTeam": "AC米兰",
-      "awayTeam": "科莫",
-      "time": "01:00",
-      "date": "2026-12-20",
-      "category": "足球",
-      "isImportant": false,
-      "status": "finished"
+      "homeTeam": "洛杉矶快船",
+      "awayTeam": "印第安纳步行者",
+      "time": "11:00",
+      "date": "2026-12-21",
+      "category": "篮球",
+      "isImportant": true,
+      "status": "upcoming"
     },
     {
       "league": "",
       "leagueType": "英超",
       "matchStage": "常规赛",
       "leagueRound": null,
-      "homeTeam": "利物浦",
-      "awayTeam": "托特纳姆热刺",
-      "time": "01:30",
-      "date": "2026-12-20",
+      "homeTeam": "阿森纳",
+      "awayTeam": "曼联",
+      "time": "00:30",
+      "date": "2026-12-21",
       "category": "足球",
       "isImportant": true,
+      "status": "finished"
+    },
+    {
+      "league": "",
+      "leagueType": "德甲",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "柏林联合",
+      "awayTeam": "霍芬海姆",
+      "time": "00:30",
+      "date": "2026-12-21",
+      "category": "足球",
+      "isImportant": false,
+      "status": "finished"
+    },
+    {
+      "league": "",
+      "leagueType": "意甲",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "热那亚",
+      "awayTeam": "乌迪内斯",
+      "time": "01:00",
+      "date": "2026-12-21",
+      "category": "足球",
+      "isImportant": false,
       "status": "finished"
     },
     {
@@ -85,10 +176,23 @@
       "leagueType": "西甲",
       "matchStage": "常规赛",
       "leagueRound": null,
-      "homeTeam": "奥萨苏纳",
-      "awayTeam": "比利亚雷亚尔",
+      "homeTeam": "阿拉维斯",
+      "awayTeam": "Elche",
       "time": "01:30",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
+      "category": "足球",
+      "isImportant": false,
+      "status": "finished"
+    },
+    {
+      "league": "",
+      "leagueType": "西甲",
+      "matchStage": "常规赛",
+      "leagueRound": null,
+      "homeTeam": "赫塔费",
+      "awayTeam": "Levante",
+      "time": "01:30",
+      "date": "2026-12-21",
       "category": "足球",
       "isImportant": false,
       "status": "finished"
@@ -98,55 +202,42 @@
       "leagueType": "德甲",
       "matchStage": "常规赛",
       "leagueRound": null,
-      "homeTeam": "莱比锡红牛",
-      "awayTeam": "多特蒙德",
-      "time": "01:30",
-      "date": "2026-12-20",
+      "homeTeam": "Schalke 04",
+      "awayTeam": "门兴格拉德巴赫",
+      "time": "02:30",
+      "date": "2026-12-21",
       "category": "足球",
       "isImportant": false,
-      "status": "finished"
+      "status": "live"
     },
     {
       "league": "",
       "leagueType": "意甲",
       "matchStage": "常规赛",
       "leagueRound": null,
-      "homeTeam": "罗马",
-      "awayTeam": "尤文图斯",
+      "homeTeam": "亚特兰大",
+      "awayTeam": "那不勒斯",
       "time": "03:45",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "足球",
       "isImportant": false,
-      "status": "upcoming"
+      "status": "live"
     },
     {
       "league": "",
       "leagueType": "西甲",
       "matchStage": "常规赛",
       "leagueRound": null,
-      "homeTeam": "巴塞罗那",
-      "awayTeam": "皇家社会",
+      "homeTeam": "Deportivo",
+      "awayTeam": "皇家马德里",
       "time": "04:00",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "足球",
       "isImportant": false,
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
-      "leagueType": "斯诺克",
-      "matchStage": "Final",
-      "leagueRound": null,
-      "homeTeam": "Zhou Yuelong",
-      "awayTeam": "J Higgins",
-      "time": "21:00",
-      "date": "2026-12-20",
-      "category": "其他",
-      "isImportant": true,
-      "status": "upcoming"
-    },
-    {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -159,7 +250,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -172,7 +263,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -185,7 +276,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -198,7 +289,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -211,7 +302,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -224,7 +315,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -237,7 +328,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -250,7 +341,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -263,7 +354,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -276,7 +367,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -289,7 +380,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -302,7 +393,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -315,7 +406,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -328,7 +419,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -341,7 +432,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -354,7 +445,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -367,7 +458,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -380,7 +471,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -393,7 +484,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -406,7 +497,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Grp A",
       "leagueRound": null,
@@ -419,7 +510,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -432,7 +523,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -445,7 +536,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -458,7 +549,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -471,7 +562,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -484,7 +575,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -497,7 +588,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -510,7 +601,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -523,7 +614,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -536,7 +627,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -549,7 +640,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -562,7 +653,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -575,7 +666,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -588,7 +679,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -601,7 +692,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -614,7 +705,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "QF",
       "leagueRound": null,
@@ -627,7 +718,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -640,7 +731,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -653,7 +744,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -666,7 +757,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -679,7 +770,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -692,7 +783,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -705,7 +796,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -718,7 +809,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -731,7 +822,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -744,7 +835,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -757,7 +848,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -770,7 +861,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -783,7 +874,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -796,7 +887,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -809,7 +900,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -822,7 +913,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 1",
       "leagueRound": null,
@@ -835,7 +926,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -848,7 +939,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -861,7 +952,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
@@ -874,7 +965,7 @@
       "status": "upcoming"
     },
     {
-      "league": "Scottish Open (14-20 Dec 2026)",
+      "league": "Championship League - Group 1 (21-22 Dec 2026)",
       "leagueType": "斯诺克",
       "matchStage": "Rd 2",
       "leagueRound": null,
